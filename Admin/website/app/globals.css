@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+:root {
+  --bg-warm: #f8f7f4;
+  --bg-card: #ffffff;
+  --ink: #111111;
+  --ink-muted: #52525b;
+  --royal-blue: #1d5ce5;
+  --royal-blue-hover: #1749b8;
+  --accent-green: #16a34a;
+  --accent-yellow: #eab308;
+  --accent-red: #dc2626;
+  --accent-purple: #7c3aed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-warm);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+.nexora-card {
+  background-color: #ffffff;
+  border: 2px solid #111111;
+  border-radius: 12px;
+  box-shadow: 3px 3px 0px #111111;
+}
+
+.nexora-card-sm {
+  background-color: #ffffff;
+  border: 1.5px solid #111111;
+  border-radius: 10px;
+  box-shadow: 2px 2px 0px #111111;
+}
+
+.nexora-btn-primary {
+  background-color: #1d5ce5;
+  color: #ffffff;
+  border: 2px solid #111111;
+  border-radius: 8px;
+  box-shadow: 2px 2px 0px #111111;
+  font-weight: 600;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+  cursor: pointer;
+}
+
+.nexora-btn-primary:hover:not(:disabled) {
+  background-color: #1749b8;
+}
+
+.nexora-btn-primary:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px #111111;
+}
+
+.nexora-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.nexora-btn-secondary {
+  background-color: #ffffff;
+  color: #111111;
+  border: 2px solid #111111;
+  border-radius: 8px;
+  box-shadow: 2px 2px 0px #111111;
+  font-weight: 600;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+  cursor: pointer;
+}
+
+.nexora-btn-secondary:hover:not(:disabled) {
+  background-color: #f3f2ee;
+}
+
+.nexora-btn-secondary:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px #111111;
+}
+
+.nexora-input {
+  background-color: #ffffff;
+  color: #111111;
+  border: 1.5px solid #111111;
+  border-radius: 8px;
+  outline: none;
+  transition: box-shadow 0.15s ease;
+}
+
+.nexora-input:focus {
+  box-shadow: 2px 2px 0px #1d5ce5;
+  border-color: #1d5ce5;
+}
+
+@keyframes radar-ping {
+  0% {
+    transform: scale(0.35);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1.15);
+    opacity: 0;
+  }
+}
+
+.animate-radar-ping {
+  animation: radar-ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes radar-sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-radar-sweep {
+  animation: radar-sweep 4s linear infinite;
+}
