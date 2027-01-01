@@ -1,0 +1,22 @@
+{
+  "name": "nexora-admin",
+  "version": "1.0.0",
+  "description": "NEXORA Offline Communication Platform - Admin Website & Central Backend",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix website install",
+    "dev": "concurrently --kill-others-on-fail -n \"SERVER,WEBSITE\" -c \"blue,green\" \"npm --prefix server run dev\" \"npm --prefix website run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:web": "npm --prefix website run dev",
+    "dev:website": "npm --prefix website run dev",
+    "build": "npm --prefix website run build",
+    "build:web": "npm --prefix website run build",
+    "start": "concurrently --kill-others-on-fail -n \"SERVER,WEBSITE\" -c \"blue,green\" \"npm --prefix server run start\" \"npm --prefix website run start\"",
+    "start:server": "npm --prefix server run start",
+    "start:web": "npm --prefix website run start",
+    "prod": "npm run build && npm run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
